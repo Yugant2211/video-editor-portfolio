@@ -1,4 +1,4 @@
-# Sanskar Gholap — Video Editor Portfolio
+# 1ST PAID CLIENT — Video Editor Portfolio
 
 Cinematic dark-theme portfolio. React 19 + Vite + TypeScript + Tailwind v4 + Framer Motion + Lucide.
 
