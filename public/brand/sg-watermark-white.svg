@@ -1,0 +1,17 @@
+<svg width="128" height="128" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="SG monogram">
+  <title>SG — Sanskar Gholap</title>
+  
+  <defs>
+    <clipPath id="b0m3"><rect x="0" y="0" width="128" height="56"/></clipPath><clipPath id="b1m3"><rect x="0" y="56" width="128" height="72"/></clipPath>
+    <mask id="gapGm3" maskUnits="userSpaceOnUse" x="0" y="0" width="128" height="128"><rect width="128" height="128" fill="#fff"/><path d="M 79 44 C 67 27 28 28 28 46 C 28 62 74 62 74 80 C 74 98 38 100 24 88" fill="none" stroke="#000" stroke-width="21" stroke-linecap="round" clip-path="url(#b0m3)"/></mask>
+    <mask id="gapSm3" maskUnits="userSpaceOnUse" x="0" y="0" width="128" height="128"><rect width="128" height="128" fill="#fff"/><path d="M 114.5 49.5 A 32 32 0 1 0 120 64 H 94" fill="none" stroke="#000" stroke-width="21" stroke-linecap="butt" clip-path="url(#b1m3)"/></mask>
+  </defs>
+  <g fill="none" stroke-linejoin="round" transform="translate(-6 0)">
+    <path d="M85 20 V 112" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M79 9 H91 V 15 L85 21 L79 15 Z" fill="#FFFFFF" stroke="none"/>
+    <path d="M 114.5 49.5 A 32 32 0 1 0 120 64 H 94" stroke="#FFFFFF" stroke-width="11" stroke-linecap="butt" mask="url(#gapGm3)"/>
+    <path d="M 79 44 C 67 27 28 28 28 46 C 28 62 74 62 74 80 C 74 98 38 100 24 88" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" mask="url(#gapSm3)"/>
+    <path d="M 114.5 49.5 A 32 32 0 1 0 120 64 H 94" stroke="#FFFFFF" stroke-width="11" stroke-linecap="butt" clip-path="url(#b1m3)"/>
+    <path d="M120 64 H94" stroke="#FFFFFF" stroke-width="11" stroke-linecap="butt"/>
+  </g>
+</svg>

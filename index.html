@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0a0a0b" />
+    <!--
+      Static copy for crawlers that don't run JS (WhatsApp, LinkedIn, Slack previews).
+      Keep in step with src/data/siteData.ts (seo); useSeo.ts re-applies it at runtime.
+      Set VITE_SITE_URL (e.g. https://sanskargholap.com, no trailing slash) in Vercel for absolute og:image / canonical URLs.
+    -->
+    <title>Sanskar Gholap — Video Editor, Motion Graphics &amp; 3D Animator</title>
+    <meta
+      name="description"
+      content="Sanskar Gholap is a video editor, motion graphics artist and 3D animator with 70+ videos edited for 10+ creators. Reels, YouTube videos and long-form content."
+    />
+    <link rel="canonical" href="%SITE_URL%/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Sanskar Gholap" />
+    <meta property="og:url" content="%SITE_URL%/" />
+    <meta property="og:title" content="Sanskar Gholap — Video Editor, Motion Graphics &amp; 3D Animator" />
+    <meta
+      property="og:description"
+      content="Stories that move. Visuals that stay. Reels, YouTube videos and long-form edits."
+    />
+    <meta property="og:image" content="%SITE_URL%/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="%SITE_URL%/og-image.jpg" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Sanskar Gholap",
+        "jobTitle": "Video Editor, Motion Graphics Artist and 3D Animator",
+        "email": "mailto:sanskargholap97@gmail.com",
+        "telephone": "+919730643150"
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Sanskar Gholap — Video Editor, Motion Graphics &amp; 3D Animator. Email sanskargholap97@gmail.com or call +91 9730643150.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
